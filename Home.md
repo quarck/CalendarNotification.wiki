@@ -10,6 +10,10 @@ Android decides on its own on what particular view to use for particular notific
 
 * Press and hold a little and then swipe down with one finger, as show on this video: [Expanding notification using one finger gesture](https://youtu.be/F7syjEvwXFc)
 
-### Q2. Sometimes app shows "SNOOZE" and "DISMISS" in the notification and sometimes it doesn't. Is it a bug? 
+#### Q2. Sometimes app shows "SNOOZE" and "DISMISS" in the notification and sometimes it doesn't. Is it a bug? 
 
 A2. Android automatically switches notification to compact views under certain conditions. You could always expand any particular notification manually to show these buttons - see Q1 for details. 
+
+#### Q3. App just says no notifications to display, nothing is shown in the app window. How to turn it on? 
+
+A3. Purpose of this app is to replace Calendar notifications with more advanced notifications with extended functionality like flexible snooze options, reminders, etc. So this app is not scanning Calendar for ongoing events, not displaying it on the main window since it was never a purpose of this app. On the main window app would only display fired calendar notifications - active and ones you've snoozed. If you don't have any such notifications - main window would be empty.
