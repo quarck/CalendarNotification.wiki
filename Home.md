@@ -17,3 +17,11 @@ A2. Android automatically switches notification to compact views under certain c
 #### Q3. App just says no notifications to display, nothing is shown in the app window. How to turn it on? 
 
 A3. Purpose of this app is to replace Calendar notifications with more advanced notifications with extended functionality like flexible snooze options, reminders, etc. So this app is not scanning Calendar for ongoing events, not displaying it on the main window since it was never a purpose of this app. On the main window app would only display fired calendar notifications - active and ones you've snoozed. If you don't have any such notifications - main window would be empty.
+
+#### Q4. Can I use swipe gesture to dismiss notification, instead of using 'Dismiss' button? 
+
+A4. Yes, you can un-select "Show 'Dismiss' button" option under Settings->Notifications and app would allow swiping event off to dismiss it. 
+
+#### Q5. What's heads-up notification?
+
+These are small popups that are showing brief information about notification over the top of the current activity. This is only supported on Android 5 and above. 
