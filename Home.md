@@ -24,4 +24,17 @@ A4. Yes, you can un-select "Show 'Dismiss' button" option under Settings->Notifi
 
 #### Q5. What's heads-up notification?
 
-These are small popups that are showing brief information about notification over the top of the current activity. This is only supported on Android 5 and above. 
+A5. These are small popups that are showing brief information about notification over the top of the current activity. This is only supported on Android 5 and above. 
+
+#### Q6. I'm seeing notifications from both, Calendar Notifications Plus and original Calendar app. Can it be fixed? 
+
+A6. It is normally doesn't happen, but could happen on some devices. The most appropriate way of doing that would be disabling notifications in your main calendar app: 
+
+##### In the Gooogle Calendar:
+Open Settings -> General -> Unselect "Notify on this device" 
+
+##### In Samsung's S-Planner: 
+Open Settings -> Notifications -> Set it to "Off"
+
+##### In Android AOSP / CyanogenMod calendar: 
+Open Settings -> General Settings -> Untick "Notifications"
