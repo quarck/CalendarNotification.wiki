@@ -38,3 +38,27 @@ Open Settings -> Notifications -> Set it to "Off"
 
 ##### In Android AOSP / CyanogenMod calendar: 
 Open Settings -> General Settings -> Untick "Notifications"
+
+#### Q7. I don't like default snooze times. Can I have 5 minutes snooze option? 
+
+A7. Snooze presets can be edited under application Settings -> Snooze Settings -> Snooze presets. 
+Snooze preset string is a comma-separated strings of snooze preset values, each value should be minutes, hours or days, e.g.: 
+
+* 5m
+* 10h
+* 3d 
+
+Also negative values are supported, negative values (and zero) are interpreted as "time until the event time". 
+
+So snooze preset string "5m, 5h, 10h, -1m" would produce the following snooze options: 
+
+* 5 minutes 
+* 5 hours 
+* 10 hours 
+* 1 minute before event time
+
+If event time already in the past - "until event time" options are omitted. 
+
+You can add up to 6 snooze presets in the app. 
+
+*PLEASE NOTE:* since Android 6.0 intervals less than 10min are not always reliable. First reminder would work just fine, but if event snoozed again for a short period of time - next reminder are don't likely to fire earlier than in 10 minutes. This is a restriction imposed by Android to save battery power. In some cases it might not apply (like phone charging or actively being used). Google "android doze standby" for more details. 
