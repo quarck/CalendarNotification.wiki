@@ -62,3 +62,16 @@ If event time already in the past - "until event time" options are omitted.
 You can add up to 6 snooze presets in the app. 
 
 *PLEASE NOTE:* since Android 6.0 intervals less than 10min are not always reliable. First reminder would work just fine, but if event snoozed again for a short period of time - next reminder are don't likely to fire earlier than in 10 minutes. This is a restriction imposed by Android to save battery power. In some cases it might not apply (like phone charging or actively being used). Google "android doze standby" for more details. 
+
+#### Q8. Can it support Android Wear? I don't see notifications on my watch
+
+A8. By default application is using "ongoing" notifications for events - such notifications cannot be accidentally dismissed from the lock screen / notifications area (so you have to use 'dismiss' button), but such notifications are usually ignored by all the wear-ables. 
+To see notifications on your wearable - please disable 'Show Dismiss button' option in the app Settings -> Notification Settings. Alternatively you could keep this option but turn "Swipe does snooze". In both cases app would switch to regular notifications and they would be forwarded to Android Wear appropriately. If you simply disable 'Show Dismiss button' - they swiping notification off would dismiss event. But if you keep it and turn "Swipe does snooze", then swiping event off would actually snooze it with 1st snooze preset (15m by default). This could cause a little confusion since you would see two actions on your wearable - "Dismiss" and "Full Dismiss". First would simply dismiss the notification via equivalent of swiping it off, and in fact would do snooze. Second would be equivalent to pressing "Dismiss" button on the notification.
+
+#### Q9. What about Pebble?
+
+A9. Several options are available for Pebble. 
+
+First you could simply enable "Forward to pebble" in the app settings, and then application would forward all notification texts to your Pebble via API provided by Pebble. But Such notifications would not be actionable. 
+
+To get actionable notifications on your Pebble you don't need to enable "Forward to pebble" option, but rather install Android Wear from Play Store and then do all the same steps as for Android Wear notifications (see Q8). Pebble integrates with Android Wear notifications and capable of handling them on your Pebble.  The only problem you might face in this situation is reminders functionality - you wan't see any reminders on your watch since Pebble would filter out notifications with same content and would not display it again. To get reminders working with actionable notifications - you could re-enable "Forward to pebble" option and then also enable "Pebble - forward reminders only" option. In this case Android Wear would handle notifications and reminders would be manually forwarded to your pebble as a separate notifications. 
