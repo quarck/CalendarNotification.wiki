@@ -2,14 +2,13 @@
 For this app to work it must be opened at least once after installation. Please don't forget to grant required calendar access permissions.
 
 ## IMPORTANT NOTE 2: 
-Please disable any Android power optimizations for this app (it won't consume much power), it is required for reliable operation: 
+Please disable any Android power optimizations for this app (it won't consume much power), it is required for reliable operation.
 
 * Samsung users: power saving for this app should be disabled in two places: 1)  Android Settings -> Battery -> App Power Saver -> Details; 2)  Android Settings -> Battery -> Battery Usage -> More -> Optimize Battery Usage. 
 
 * Xiaomi/MIUI users: to disable power saving for this app, open Security app, go to Battery -> App battery saver and change background settings for this app to "No restrictions"
 
-* Instructions for other devices would be added later
-
+* Instructions for other devices would be added later (please don't hesitate to submit instructions for your device to be added into this FAQ)
 
 
 ## Common questions
